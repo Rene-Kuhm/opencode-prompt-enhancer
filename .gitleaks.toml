@@ -1,0 +1,4 @@
+title = "opencode-prompt-enhancer gitleaks config"
+
+[extend]
+useDefault = true
